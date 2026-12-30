@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241207">
+<title>GIZA | Your Nutrition, Our Responsibility</title>
+<meta name="description" content="Personalized nutrition counselling, diet planning and wellness consultations by GIZA.">
+
+<style>
+:root {
+  --brown: #241207;
+  --brown2: #392313;
+  --gold: #e8ae43;
+  --green: #829b55;
+  --cream: #faf7ef;
+  --white: #fff;
+  --text: #30251c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--brown);
+  color: white;
+  padding: 15px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.brand { font-family: Georgia, serif; color: var(--gold); font-size: 27px; letter-spacing: 5px; }
+.brand small { display: block; color: #b9c78e; font: 9px Arial; letter-spacing: 1px; }
+nav { display: flex; gap: 22px; }
+nav a { color: white; text-decoration: none; font-size: 13px; }
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 570px;
+  padding: 90px 8%;
+  background: linear-gradient(110deg, #241207 0%, #392313 65%, #49301a 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.hero-content { max-width: 700px; }
+.eyebrow { color: var(--gold); letter-spacing: 3px; font-size: 12px; text-transform: uppercase; }
+h1 { font: 58px/1.15 Georgia, serif; margin: 22px 0; }
+h1 span { color: var(--gold); }
+.hero p { color: #e5ddd1; max-width: 540px; font-size: 16px; }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--brown);
+  text-decoration: none;
+  border: 0;
+  padding: 14px 25px;
+  margin-top: 28px;
+  font-weight: bold;
+  border-radius: 3px;
+  cursor: pointer;
+}
+section { padding: 75px 8%; }
+.section-heading { text-align: center; margin-bottom: 38px; }
+.section-heading h2 { font: 38px Georgia, serif; color: var(--brown); }
+.section-heading p { color: #776b5e; margin-top: 8px; }
+.gold-line { width: 55px; height: 3px; background: var(--gold); margin: 15px auto; }
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; }
+.about-card {
+  background: var(--brown);
+  color: white;
+  padding: 45px;
+  border-left: 5px solid var(--gold);
+}
+.about-card h3 { color: var(--gold); font: 29px Georgia, serif; margin-bottom: 15px; }
+.about-copy h2 { font: 38px Georgia, serif; color: var(--brown); margin-bottom: 18px; }
+.about-copy p { color: #665b50; }
+.team { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 28px; }
+.team-card { background: white; padding: 22px; border-bottom: 3px solid var(--gold); }
+.team-card h3 { color: var(--brown); font-family: Georgia, serif; }
+.team-card small { color: var(--green); }
+.services { background: #f0eadc; }
+.service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.service {
+  background: white;
+  padding: 28px 22px;
+  border: 1px solid #e7decc;
+  transition: .2s;
+}
+.service:hover { transform: translateY(-4px); border-color: var(--gold); }
+.service .number { color: var(--gold); font: 28px Georgia, serif; }
+.service h3 { color: var(--brown); margin: 10px 0; font: 21px Georgia, serif; }
+.service p { color: #766b5e; font-size: 14px; }
+.registration { background: var(--brown); color: white; }
+.registration .section-heading h2 { color: white; }
+.registration .section-heading p { color: #d5c9b8; }
+.form-box { max-width: 650px; margin: auto; background: white; color: var(--text); padding: 35px; border-top: 4px solid var(--gold); }
+.form-box label { display: block; font-size: 13px; font-weight: bold; margin: 14px 0 5px; }
+.form-box input, .form-box select {
+  width: 100%; padding: 13px; border: 1px solid #d8d0c5;
+  background: #fff; border-radius: 3px; font-size: 15px;
+}
+.form-box .btn { width: 100%; }
+.notice { font-size: 12px; color: #766b5e; margin-top: 12px; }
+.contact { text-align: center; }
+.contact p { margin: 8px; color: #665b50; }
+footer { background: #160b05; text-align: center; padding: 28px; color: #c8bba9; font-size: 12px; }
+footer strong { color: var(--gold); }
+@media(max-width:700px) {
+  header { padding: 13px 5%; }
+  nav { gap: 10px; }
+  nav a { font-size: 11px; }
+  .brand { font-size: 23px; }
+  h1 { font-size: 42px; }
+  .hero { min-height: 480px; padding: 65px 7%; }
+  section { padding: 55px 6%; }
+  .about { grid-template-columns: 1fr; }
+  .service-grid { grid-template-columns: 1fr; }
+  .team { grid-template-columns: 1fr; }
+  .form-box { padding: 22px; }
+  .section-heading h2, .about-copy h2 { font-size: 31px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">GIZA
+    <small>YOUR NUTRITION, OUR RESPONSIBILITY</small>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#register">Register</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Welcome to GIZA Nutrition & Wellness</div>
+    <h1>Your Health.<br><span>Our Responsibility.</span></h1>
+    <p>Personalized nutrition guidance and thoughtful wellness support to help you build healthier habits and a better relationship with food.</p>
+    <a class="btn" href="#register">BOOK A CONSULTATION →</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div class="about-card">
+      <div class="eyebrow">Our philosophy</div>
+      <h3>Nutrition is more than a diet.</h3>
+      <p>We believe that healthy eating should be practical, enjoyable and personalized. Our goal is to support individuals with nutrition guidance suited to their needs.</p>
+    </div>
+    <div class="about-copy">
+      <h2>About GIZA</h2>
+      <p>GIZA is a nutrition and wellness brand committed to personalized nutrition counselling, dietary guidance and supporting healthier lifestyles.</p>
+      <div class="team">
+        <div class="team-card">
+          <h3>Dr. Hazar</h3>
+          <small>CEO of GIZA</small>
+        </div>
+        <div class="team-card">
+          <h3>Shaik Mohd. Shanoor</h3>
+          <small>COO & MD of GIZA</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-heading">
+    <h2>Our Services</h2>
+    <div class="gold-line"></div>
+    <p>Nutrition guidance designed around individual needs.</p>
+  </div>
+  <div class="service-grid">
+    <div class="service"><div class="number">01</div><h3>Weight Management</h3><p>Personalized nutrition guidance for weight loss and weight gain goals.</p></div>
+    <div class="service"><div class="number">02</div><h3>Personalized Diets</h3><p>Customized dietary plans based on individual needs and preferences.</p></div>
+    <div class="service"><div class="number">03</div><h3>Nutrition Counselling</h3><p>Individual nutrition guidance and support for healthier habits.</p></div>
+    <div class="service"><div class="number">04</div><h3>Women's Nutrition</h3><p>Nutrition support for women's health and changing nutritional needs.</p></div>
+    <div class="service"><div class="number">05</div><h3>Maternal & Child Nutrition</h3><p>Nutrition counselling for maternal and child nutritional needs.</p></div>
+    <div class="service"><div class="number">06</div><h3>Sports Nutrition</h3><p>Nutrition guidance for physical activity and sports performance goals.</p></div>
+    <div class="service"><div class="number">07</div><h3>Medical Nutrition Therapy</h3><p>Nutrition support for health conditions, subject to professional assessment.</p></div>
+    <div class="service"><div class="number">08</div><h3>Online Consultation</h3><p>Connect with GIZA for online nutrition consultations.</p></div>
+    <div class="service"><div class="number">09</div><h3>In-Person Consultation</h3><p>Enquire about an in-person nutrition consultation.</p></div>
+  </div>
+</section>
+
+<section class="registration" id="register">
+  <div class="section-heading">
+    <h2>Begin Your GIZA Journey</h2>
+    <div class="gold-line"></div>
+    <p>Share your details to request a consultation.</p>
+  </div>
+
+  <form class="form-box" id="patientForm">
+    <label for="name">Full Name *</label>
+    <input id="name" required placeholder="Enter your full name">
+
+    <label for="phone">Phone Number *</label>
+    <input id="phone" type="tel" required pattern="[0-9+\-\s]{10,16}" placeholder="Enter your phone number">
+
+    <label for="service">Service Required *</label>
+    <select id="service" required>
+      <option value="">Select a service</option>
+      <option>Weight loss</option>
+      <option>Weight gain</option>
+      <option>Personalized diet plan</option>
+      <option>Nutrition counselling</option>
+      <option>Women's nutrition</option>
+      <option>Maternal and child nutrition</option>
+      <option>Sports nutrition</option>
+      <option>Medical nutrition therapy</option>
+    </select>
+
+    <label for="mode">Consultation Preference *</label>
+    <select id="mode" required>
+      <option value="">Select preference</option>
+      <option>Online</option>
+      <option>In-person</option>
+    </select>
+
+    <button class="btn" type="submit">SEND REGISTRATION ON WHATSAPP →</button>
+    <p class="notice">Your WhatsApp application will open with your enquiry details. You can review and send the message to GIZA. Please do not include medical reports or sensitive health information here.</p>
+  </form>
+</section>
+
+<section class="contact">
+  <div class="section-heading">
+    <h2>Contact GIZA</h2>
+    <div class="gold-line"></div>
+    <p>We look forward to hearing from you.</p>
+  </div>
+  <p><strong>Email:</strong> GizaBusiness@gmail.com</p>
+  <p><strong>Phone:</strong> +91 9381791901</p>
+  <p><strong>Additional contact:</strong> +91 7981453424</p>
+  <a class="btn" href="https://wa.me/919381791901">CHAT WITH GIZA</a>
+</section>
+</main>
+
+<footer>
+  <strong>GIZA</strong><br>
+  Your Nutrition, Our Responsibility<br>
+  © 2026 GIZA. All rights reserved.
+</footer>
+
+<script>
+document.getElementById("patientForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const mode = document.getElementById("mode").value;
+
+  const message =
+    "Hello GIZA, I would like to request a consultation.%0A%0A" +
+    "Name: " + encodeURIComponent(name) + "%0A" +
+    "Phone: " + encodeURIComponent(phone) + "%0A" +
+    "Service: " + encodeURIComponent(service) + "%0A" +
+    "Consultation: " + encodeURIComponent(mode);
+
+  window.open("https://wa.me/919381791901?text=" + message, "_blank");
+});
+</script>
+
+</body>
+</html>
